@@ -27,13 +27,13 @@ A simple React application that allows users to manage posts by performing CRUD 
 1. Clone the repository:
 
     ```bash
-    git clone YOUR_GITHUB_REPOSITORY_URL
+    git clone https://github.com/JainishaPatel/React-Posts-Management.git
     ```
 
 2. Navigate to the project directory:
 
     ```bash
-    cd YOUR_PROJECT_NAME
+    cd React-Posts-Management
     ```
 
 3. Install dependencies:
