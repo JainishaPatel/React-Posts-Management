@@ -1,0 +1,155 @@
+/* Main Background */
+body {
+    background-color: #0f172a;
+    color: #f1f5f9;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Posts Container */
+.posts-container {
+    max-width: 1200px;
+    margin: 10px auto;
+    padding: 20px;
+}
+
+/* Posts List */
+.posts-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Post Card */
+.post-card {
+    background-color: #1e293b;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Post Title */
+.post-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #38bdf8;
+    margin: 0 0 12px;
+    text-transform: capitalize;
+}
+
+/* Post Body */
+.post-body {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #cbd5e1;
+    margin-bottom: 22px;
+}
+
+/* Buttons */
+.post-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.post-actions button {
+    padding: 9px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Edit Button */
+.edit-btn {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.edit-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Delete Button */
+.delete-btn {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.delete-btn:hover {
+    background-color: #b91c1c;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: #1e293b;
+    border-radius: 10px;
+    /* border: 1px solid #334155; */
+    margin-bottom: 20px;
+}
+
+form div {
+    flex: 1;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    outline: none;
+    background-color: #0f172a;
+    color: #fff;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+form input::placeholder {
+    color: #94a3b8;
+}
+
+form input:focus {
+    border-color: #38bdf8;
+}
+
+form button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .posts-container {
+        padding: 12px;
+    }
+
+    .posts-list {
+        grid-template-columns: 1fr;
+    }
+}
